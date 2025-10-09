@@ -1,0 +1,10 @@
+.Descr{
+    text-indent: 30px;
+    width: 100%;
+    display: flex; 
+    flex-direction: column;
+    font-size: 20px;
+    margin: 50px 0;
+    color: slategrey;
+    text-align: justify;
+  }

@@ -1,0 +1,15 @@
+@import "../styles/AboutPageCss/Descr.css";
+@import "../styles/AboutPageCss/Diagrams.css";
+@import "../styles/AboutPageCss/Videos.css";
+
+
+.AboutPage {
+  padding: 50px;
+  text-align: center;
+}
+.Container {
+  max-width: 1200px;
+  width: 95%;
+  margin: auto;
+}
+

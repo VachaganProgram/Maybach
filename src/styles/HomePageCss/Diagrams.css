@@ -1,0 +1,88 @@
+.btn a {
+  display: inline-block;
+  text-decoration: none;
+  font-size: 1.375rem;
+  padding: 0.625rem 1.25rem;
+  border: 2px solid black;
+  border-radius: 1.875rem;
+  background-color: black;
+  color: #bba46e;
+  margin-bottom: 50px;
+
+  &:hover {
+    background: #fff;
+    color: #14437c;
+  }
+}
+.Diagrams {
+  display: flex;
+  justify-content: space-between;
+  padding: 50px 0;
+  flex-wrap: wrap;
+}
+
+.chart {
+  width: 32%;
+  height: 350px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  border: 4px solid transparent;
+}
+
+.chart h3 {
+  font-size: 20px;
+  word-wrap: break-word;
+  padding: 20px 20px 20px 20px;
+  text-align: center;
+  width: 100%;
+}
+
+#myChart1 {
+  background-color: #f8e6e6;
+  border-color: #d88a8a;
+  color: #ba7474;
+}
+
+#myChart2 {
+  background-color: #e6f8e6;
+  border-color: #8ad88a;
+  color: #49a649;
+}
+
+#myChart3 {
+  background-color: #e6e6f8;
+  border-color: #8a8ad8;
+  color: #7171ba;
+}
+@media (max-width: 768px) {
+  .Diagrams {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .chart {
+    width: 90%;
+    margin-bottom: 20px;
+  }
+
+  .chart h3 {
+    font-size: 18px;
+  }
+}
+@media (max-width: 420px) {
+  .chart-container {
+    width: 30%;
+  }
+}
+@media (max-width: 350px) {
+  .Diagrams {
+    align-items: center;
+    justify-content: center;
+  }
+}

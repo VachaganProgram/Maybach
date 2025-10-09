@@ -1,0 +1,22 @@
+.NotFoundPage {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: black; 
+}
+
+.Error {
+  flex: 1; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 80px;
+}
+
+/* Картинка */
+.Error img {
+  max-width: 35%;
+  max-height: 35%;
+  object-fit: contain; 
+  border-radius: 25px;
+}

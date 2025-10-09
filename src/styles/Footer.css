@@ -1,0 +1,139 @@
+.Footer {
+  bottom: 0;
+  width: 100%;
+  background: linear-gradient(45deg, rgba(0, 0, 0, 0.95), rgba(25, 25, 25, 0.95));
+  color: #c2c2c2;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 40px 20px;
+  box-sizing: border-box;
+  backdrop-filter: blur(8px);
+}
+
+.FooterContacts {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.FooterContacts a {
+  color: #c2c2c2;
+  text-decoration: none;
+  font-size: 18px;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.FooterContacts a:hover {
+  color: #ffffff;
+  transform: translateY(-3px);
+}
+
+.FooterIcons {
+  display: flex;
+  gap: 10px;
+}
+
+.FooterIcons a {
+  color: #e8c547;
+  font-size: 20px;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.FooterIcons a:hover {
+  color: #ffffff;
+  transform: scale(1.1);
+}
+
+.FooterLinks {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.FooterLinks a {
+  color: #c2c2c2;
+  text-decoration: none;
+  font-size: 18px;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.FooterLinks a::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: #e8c547;
+  position: absolute;
+  bottom: -3px;
+  left: 0;
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.FooterLinks a:hover {
+  color: #ffffff;
+}
+
+.FooterLinks a:hover::after {
+  transform: scaleX(1);
+}
+
+/* 📌 Стили для "Created by..." (жёлтая линия) */
+.FooterAvtor {
+  font-size: 18px;
+}
+
+.FooterAvtor span a {
+  text-decoration: none;
+  font-size: 18px;
+  color: #e8c547;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.FooterAvtor span a::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: #e8c547;
+  position: absolute;
+  bottom: -3px;
+  left: 0;
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.FooterAvtor span a:hover {
+  color: #ffffff;
+}
+
+.FooterAvtor span a:hover::after {
+  transform: scaleX(1);
+}
+
+/* 📌 Адаптация */
+@media (max-width: 1020px) {
+  .Footer {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    padding: 15px;
+  }
+
+  .FooterContacts, .FooterLinks, .FooterAvtor {
+    gap: 8px;
+    margin-top: 10px;
+  }
+
+  .FooterContacts a, .FooterLinks a, .FooterAvtor span a {
+    font-size: 17px;
+  }
+
+  .FooterIcons a {
+    font-size: 22px;
+    margin-top: 15px;
+  }
+}

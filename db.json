@@ -1,0 +1,1194 @@
+{
+     "Header": [
+        {
+            "lang": "en",
+            "logo": {
+                "src": "/images/Logo-Maybach.png",
+                "alt": "Maybach logo"
+            },
+            "title": "Maybach",
+            "navLinks": [
+                {
+                    "to": "/",
+                    "text": "Home"
+                },
+                {
+                    "to": "/about",
+                    "text": "About Us"
+                },
+                {
+                    "to": "/content",
+                    "text": "Contacts"
+                }
+            ],
+            "langButtons": [
+                {
+                    "lang": "en",
+                    "text": "Eng",
+                    "flagSrc": "https://upload.wikimedia.org/wikipedia/commons/8/83/Flag_of_the_United_Kingdom_%283-5%29.svg",
+                    "flagAlt": "UK Flag"
+                },
+                {
+                    "lang": "ru",
+                    "text": "Рус",
+                    "flagSrc": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Flag_of_Russia.svg",
+                    "flagAlt": "Russian Flag"
+                },
+                {
+                    "lang": "am",
+                    "text": "Հայ",
+                    "flagSrc": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Flag_of_Armenia.svg",
+                    "flagAlt": "Armenian Flag"
+                }
+            ]
+        },
+        {
+            "lang": "ru",
+            "logo": {
+                "src": "/images/Logo-Maybach.png",
+                "alt": "Логотип Майбах"
+            },
+            "title": "Майбах",
+            "navLinks": [
+                {
+                    "to": "/",
+                    "text": "Главная"
+                },
+                {
+                    "to": "/about",
+                    "text": "О нас"
+                },
+                {
+                    "to": "/content",
+                    "text": "Контакты"
+                }
+            ],
+            "langButtons": [
+                {
+                    "lang": "en",
+                    "text": "Eng",
+                    "flagSrc": "https://upload.wikimedia.org/wikipedia/commons/8/83/Flag_of_the_United_Kingdom_%283-5%29.svg",
+                    "flagAlt": "Флаг Великобритании"
+                },
+                {
+                    "lang": "ru",
+                    "text": "Рус",
+                    "flagSrc": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Flag_of_Russia.svg",
+                    "flagAlt": "Флаг России"
+                },
+                {
+                    "lang": "am",
+                    "text": "Հայ",
+                    "flagSrc": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Flag_of_Armenia.svg",
+                    "flagAlt": "Флаг Армении"
+                }
+            ]
+        },
+        {
+            "lang": "am",
+            "logo": {
+                "src": "/images/Logo-Maybach.png",
+                "alt": "Maybach-ի լոգո"
+            },
+            "title": "Մայբախ",
+            "navLinks": [
+                {
+                    "to": "/",
+                    "text": "Գլխավոր"
+                },
+                {
+                    "to": "/about",
+                    "text": "Մեր մասին"
+                },
+                {
+                    "to": "/content",
+                    "text": "Կոնտակտներ"
+                }
+            ],
+            "langButtons": [
+                {
+                    "lang": "en",
+                    "text": "Eng",
+                    "flagSrc": "https://upload.wikimedia.org/wikipedia/commons/8/83/Flag_of_the_United_Kingdom_%283-5%29.svg",
+                    "flagAlt": "Մեծ Բրիտանիայի դրոշ"
+                },
+                {
+                    "lang": "ru",
+                    "text": "Рус",
+                    "flagSrc": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Flag_of_Russia.svg",
+                    "flagAlt": "Ռուսաստանի դրոշ"
+                },
+                {
+                    "lang": "am",
+                    "text": "Հայ",
+                    "flagSrc": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Flag_of_Armenia.svg",
+                    "flagAlt": "Հայաստանի դրոշ"
+                }
+            ]
+        }
+    ],
+    "Home_Slider": [
+        {
+            "images": [
+                {
+                    "src": "../images/img1.jpg",
+                    "alt": "Maybach Image 1"
+                },
+                {
+                    "src": "../images/img2.jpg",
+                    "alt": "Maybach Image 2"
+                },
+                {
+                    "src": "../images/img3.jpg",
+                    "alt": "Maybach Image 3"
+                },
+                {
+                    "src": "../images/img4.jpg",
+                    "alt": "Maybach Image 4"
+                },
+                {
+                    "src": "../images/img5.jpg",
+                    "alt": "Maybach Image 5"
+                },
+                {
+                    "src": "../images/img6.jpg",
+                    "alt": "Maybach Image 6"
+                },
+                {
+                    "src": "../images/img7.jpg",
+                    "alt": "Maybach Image 7"
+                },
+                {
+                    "src": "../images/img8.jpg",
+                    "alt": "Maybach Image 8"
+                },
+                {
+                    "src": "../images/img9.jpg",
+                    "alt": "Maybach Image 9"
+                },
+                {
+                    "src": "../images/img10.jpg",
+                    "alt": "Maybach Image 10"
+                }
+            ]
+        }
+    ],
+    "Home_Descr": [
+        {
+            "lang": "en",
+            "content": [
+                "Maybach is a luxury car brand renowned for its powerful engines, exceptional comfort, and advanced technologies, designed for drivers with the highest expectations.",
+                "Maybach embodies luxury, elegance, and innovation. By combining German automotive traditions with innovative solutions, we create vehicles that set new standards for comfort and style.",
+                "Every Maybach is a work of art, where every detail makes your journey unique and unforgettable. Discover a world where elegance and power converge, and your desires become our source of inspiration."
+            ]
+        },
+        {
+            "lang": "ru",
+            "content": [
+                "Майбах — это бренд роскошных автомобилей, известный своими мощными двигателями, исключительным комфортом и передовыми технологиями, созданный для водителей с самыми высокими требованиями.",
+                "Майбах воплощает роскошь, элегантность и инновации. Сочетая традиции немецкого автопрома с инновационными решениями, мы создаем автомобили, которые устанавливают новые стандарты комфорта и стиля.",
+                "Каждый Майбах — это произведение искусства, где каждая деталь делает ваше путешествие уникальным и незабываемым. Откройте для себя мир, где элегантность и мощь сливаются воедино, а ваши желания становятся источником нашего вдохновения."
+            ]
+        },
+        {
+            "lang": "am",
+            "content": [
+                "Maybach-ը դա շքեղ ավտոմոբիլների բրենդ է, որը հայտնի է իր հզոր շարժիչներով, բացառիկ հարմարավետությամբ և առաջադեմ տեխնոլոգիաներով, նախատեսված ամենաբարձր պահանջներով վարորդների համար։",
+                "Maybach-ը շքեղության, նրբագեղության և նորարարության մարմնավորում է։ Գերմանական ավտոարդյունաբերության ավանդույթներն ու նորարարական լուծումները համադրելով՝ մենք ստեղծում ենք ավտոմեքենաներ, որոնք սահմանում են հարմարավետության և ոճի նոր չափանիշներ։",
+                "Ամեն մի Maybach արվեստի գործ է, որտեղ յուրաքանչյուր մանրուք ձեր ուղևորությունը դարձնում է յուրահատուկ և անմոռանալի։ Բացահայտեք աշխարհը, որտեղ նրբագեղությունն ու ուժը հանդիպում են, իսկ ձեր ցանկությունները դառնում են մեր ներշնչանքի աղբյուրը։"
+            ]
+        }
+    ],
+    "Home_Videos": [
+        {
+            "videos": [
+                {
+                    "src": "/images/video-1.mp4",
+                    "alt": "Maybach Video 1"
+                },
+                {
+                    "src": "/images/video-2.mp4",
+                    "alt": "Maybach Video 2"
+                }
+            ]
+        }
+    ],
+    "Home_Diagrams": [
+        {
+            "lang": "en",
+            "linkText": "Want to know more",
+            "charts": [
+                {
+                    "title": "Top 5 Best Cars in 2022",
+                    "data": [
+                        [
+                            "Country",
+                            "Production (Mhl)"
+                        ],
+                        [
+                            "Maybach",
+                            57.8
+                        ],
+                        [
+                            "Rolls Royce",
+                            50
+                        ],
+                        [
+                            "Maserati",
+                            24.6
+                        ],
+                        [
+                            "Bentley",
+                            48.6
+                        ],
+                        [
+                            "Aston Martin",
+                            23.5
+                        ]
+                    ]
+                },
+                {
+                    "title": "Top 5 Best Cars in 2023",
+                    "data": [
+                        [
+                            "Country",
+                            "Production (Mhl)"
+                        ],
+                        [
+                            "Maybach",
+                            45.1
+                        ],
+                        [
+                            "Rolls Royce",
+                            50.2
+                        ],
+                        [
+                            "Masserati",
+                            40.7
+                        ],
+                        [
+                            "Bentley",
+                            20.3
+                        ],
+                        [
+                            "Aston Martin",
+                            30.2
+                        ]
+                    ]
+                },
+                {
+                    "title": "Top 5 Best Cars in 2024",
+                    "data": [
+                        [
+                            "Country",
+                            "Production (Mhl)"
+                        ],
+                        [
+                            "Maybach",
+                            52.4
+                        ],
+                        [
+                            "Rolls Royce",
+                            46.8
+                        ],
+                        [
+                            "Masserati",
+                            38.5
+                        ],
+                        [
+                            "Bentley",
+                            29.4
+                        ],
+                        [
+                            "Aston Martin",
+                            28.1
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "lang": "ru",
+            "linkText": "Хотите узнать больше",
+            "charts": [
+                {
+                    "title": "Топ-5 лучших автомобилей в 2022 году",
+                    "data": [
+                        [
+                            "Country",
+                            "Production (Mhl)"
+                        ],
+                        [
+                            "Майбах",
+                            57.8
+                        ],
+                        [
+                            "Роллс-Ройс",
+                            50
+                        ],
+                        [
+                            "Мазерати",
+                            24.6
+                        ],
+                        [
+                            "Бентли",
+                            48.6
+                        ],
+                        [
+                            "Астон Мартин",
+                            23.5
+                        ]
+                    ]
+                },
+                {
+                    "title": "Топ-5 лучших автомобилей в 2023 году",
+                    "data": [
+                        [
+                            "Country",
+                            "Production (Mhl)"
+                        ],
+                        [
+                            "Майбах",
+                            45.1
+                        ],
+                        [
+                            "Роллс-Ройс",
+                            50.2
+                        ],
+                        [
+                            "Мазерати",
+                            40.7
+                        ],
+                        [
+                            "Бентли",
+                            20.3
+                        ],
+                        [
+                            "Астон Мартин",
+                            30.2
+                        ]
+                    ]
+                },
+                {
+                    "title": "Топ-5 лучших автомобилей в 2024 году",
+                    "data": [
+                        [
+                            "Country",
+                            "Production (Mhl)"
+                        ],
+                        [
+                            "Майбах",
+                            52.4
+                        ],
+                        [
+                            "Роллс-Ройс",
+                            46.8
+                        ],
+                        [
+                            "Мазерати",
+                            38.5
+                        ],
+                        [
+                            "Бентли",
+                            29.4
+                        ],
+                        [
+                            "Астон Мартин",
+                            28.1
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "lang": "am",
+            "linkText": "Ուզում եք իմանալ ավելին",
+            "charts": [
+                {
+                    "title": "Թոփ 5 լավագույն մեքենաները 2022թ․ին",
+                    "data": [
+                        [
+                            "Country",
+                            "Production (Mhl)"
+                        ],
+                        [
+                            "Մայբախ",
+                            57.8
+                        ],
+                        [
+                            "Ռոլս-Ռոյս",
+                            50
+                        ],
+                        [
+                            "Մազերատի",
+                            24.6
+                        ],
+                        [
+                            "Բենտլի",
+                            48.6
+                        ],
+                        [
+                            "Ասթոն Մարտին",
+                            23.5
+                        ]
+                    ]
+                },
+                {
+                    "title": "Թոփ 5 լավագույն մեքենաները 2023թ․ին",
+                    "data": [
+                        [
+                            "Country",
+                            "Production (Mhl)"
+                        ],
+                        [
+                            "Մայբախ",
+                            45.1
+                        ],
+                        [
+                            "Ռոլս-Ռոյս",
+                            50.2
+                        ],
+                        [
+                            "Մազերատի",
+                            40.7
+                        ],
+                        [
+                            "Բենտլի",
+                            20.3
+                        ],
+                        [
+                            "Ասթոն Մարտին",
+                            30.2
+                        ]
+                    ]
+                },
+                {
+                    "title": "Թոփ 5 լավագույն մեքենաները 2024թ․ին",
+                    "data": [
+                        [
+                            "Country",
+                            "Production (Mhl)"
+                        ],
+                        [
+                            "Մայբախ",
+                            52.4
+                        ],
+                        [
+                            "Ռոլս-Ռոյս",
+                            46.8
+                        ],
+                        [
+                            "Մազերատի",
+                            38.5
+                        ],
+                        [
+                            "Բենտլի",
+                            29.4
+                        ],
+                        [
+                            "Ասթոն Մարտին",
+                            28.1
+                        ]
+                    ]
+                }
+            ]
+        }
+    ],
+    "About_Maybach": [
+        {
+            "lang": "en",
+            "title": "The History of Maybach",
+            "images": [
+                {
+                    "src": "./images/maybach1.jpg",
+                    "alt": "Maybach 1"
+                },
+                {
+                    "src": "./images/maybach2.jpg",
+                    "alt": "Maybach 2"
+                },
+                {
+                    "src": "./images/maybach3.jpg",
+                    "alt": "Maybach 3"
+                },
+                {
+                    "src": "./images/Maybach4.jpg",
+                    "alt": "Maybach 4"
+                }
+            ],
+            "sections": [
+                {
+                    "heading": "1. Foundation and First Steps",
+                    "content": "Maybach was founded in 1909 by Wilhelm Maybach as an exclusive German automotive company that began producing luxury cars and engines. Maybach became renowned for its technical innovations, high performance, and cutting-edge solutions, which were among the market leaders of the time. Wilhelm Maybach, who had previously worked with Daimler-Benz, initially developed exceptional engines, including those for aviation. Later, his company shifted its focus to automobile production, creating luxurious and powerful vehicles characterized by quality and technological advancement. In the production of engines and automobiles, Maybach became a prominent representative of the German market, securing a leading position in the world of automotive technology. Today, the Maybach name is synonymous with high-end automobiles featuring exceptional engines and design."
+                },
+                {
+                    "heading": "2. Post-War Period and Maybach's Revival",
+                    "content": "After World War II, when Maybach was forced to halt production, it began to recover in the 1950s. The post-war period brought financial difficulties and material shortages. However, by the 1960s, the company gained new momentum when Mercedes-Benz acquired it and integrated it, creating the Mercedes-Maybach brand. From then on, Maybach became part of the premium model market, where luxury and innovative technologies combined to deliver exceptional products. In 1997, Mercedes-Benz relaunched the Maybach brand, targeting new markets with the goal of producing ultra-luxury vehicles of the highest quality. Maybach introduced its first new models, the Maybach 57 and Maybach 62, which marked the company’s revival. These models ushered in a new era in automotive luxury, becoming symbols of a unique and prestigious brand."
+                },
+                {
+                    "heading": "3. Current Developments and Innovations",
+                    "content": [
+                        "In 2002, when Mercedes-Benz fully relaunched Maybach, the company began producing cutting-edge models such as the Maybach 57 and Maybach 62. These models represented luxury vehicles distinguished by advanced technologies, powerful engines, and premium materials. These cars became global symbols of luxury and excellence. Eventually, Mercedes-Maybach continued its business, creating newer models like the Maybach S-Class and Maybach GLS, which combine innovative technologies such as autonomous driving, safety features, climate control systems, and audio technology. These vehicles are designed with incredible comfort, ensuring the highest level of luxury and safety.",
+                        "The latest technologies and designs make Maybach one of the leaders in the automotive industry. In 2020, the company introduced new combined models—accessible luxury vehicles while also offering higher-end variants that combine perfect performance, innovative technologies, and unprecedented comfort."
+                    ]
+                }
+            ]
+        },
+        {
+            "lang": "ru",
+            "title": "История Maybach",
+            "images": [
+                {
+                    "src": "./images/maybach1.jpg",
+                    "alt": "Maybach 1"
+                },
+                {
+                    "src": "./images/maybach2.jpg",
+                    "alt": "Maybach 2"
+                },
+                {
+                    "src": "./images/maybach3.jpg",
+                    "alt": "Maybach 3"
+                },
+                {
+                    "src": "./images/Maybach4.jpg",
+                    "alt": "Maybach 4"
+                }
+            ],
+            "sections": [
+                {
+                    "heading": "1. Основание и первые шаги",
+                    "content": "Maybach был основан в 1909 году Вильгельмом Майбахом как эксклюзивная немецкая автомобильная компания, начавшая производство роскошных автомобилей и двигателей. Maybach прославился своими техническими инновациями, высокой производительностью и передовыми решениями, которые были лидерами рынка того времени. Вильгельм Майбах, ранее работавший с Daimler-Benz, изначально разрабатывал исключительные двигатели, в том числе для авиации. Позже его компания сосредоточилась на производстве автомобилей, создавая роскошные и мощные машины, отличавшиеся качеством и технологическим прогрессом. В производстве двигателей и автомобилей Maybach стал выдающимся представителем немецкого рынка, заняв лидирующие позиции в мире автомобильных технологий. Сегодня имя Maybach является синонимом высококлассных автомобилей с исключительными двигателями и дизайном."
+                },
+                {
+                    "heading": "2. Послевоенный период и возрождение Maybach",
+                    "content": "После Второй мировой войны, когда Maybach был вынужден приостановить производство, он начал восстанавливаться в 1950-х годах. Послевоенный период принес финансовые трудности и нехватку материалов. Однако в 1960-х годах компания обрела новый импульс, когда Mercedes-Benz приобрел ее и интегрировал, создав бренд Mercedes-Maybach. С этого момента Maybach стал частью рынка премиум-моделей, где роскошь и инновационные технологии сочетались для создания исключительных продуктов. В 1997 году Mercedes-Benz перезапустил бренд Maybach, нацелившись на новые рынки с целью производства ультрароскошных автомобилей высочайшего качества. Maybach представил свои первые новые модели — Maybach 57 и Maybach 62, которые ознаменовали возрождение компании. Эти модели открыли новую эру в автомобильной роскоши, став символами уникального и престижного бренда."
+                },
+                {
+                    "heading": "3. Современные разработки и инновации",
+                    "content": [
+                        "В 2002 году, когда Mercedes-Benz полностью перезапустил Maybach, компания начала выпускать передовые модели, такие как Maybach 57 и Maybach 62. Эти модели представляли собой роскошные автомобили, отличавшиеся передовыми технологиями, мощными двигателями и высококачественными материалами. Эти машины стали мировыми символами роскоши и превосходства. В итоге Mercedes-Maybach продолжил свою деятельность, создавая новые модели, такие как Maybach S-Class и Maybach GLS, которые сочетают инновационные технологии, такие как автономное вождение, функции безопасности, системы климат-контроля и аудиотехнологии. Эти автомобили разработаны с невероятным комфортом, обеспечивая высочайший уровень роскоши и безопасности.",
+                        "Новейшие технологии и дизайн делают Maybach одним из лидеров автомобильной индустрии. В 2020 году компания представила новые комбинированные модели — доступные роскошные автомобили, а также более дорогие варианты, которые сочетают идеальную производительность, инновационные технологии и непревзойденный комфорт."
+                    ]
+                }
+            ]
+        },
+        {
+            "lang": "am",
+            "title": "Maybach-ի պատմությունը",
+            "images": [
+                {
+                    "src": "./images/maybach1.jpg",
+                    "alt": "Maybach 1"
+                },
+                {
+                    "src": "./images/maybach2.jpg",
+                    "alt": "Maybach 2"
+                },
+                {
+                    "src": "./images/maybach3.jpg",
+                    "alt": "Maybach 3"
+                },
+                {
+                    "src": "./images/Maybach4.jpg",
+                    "alt": "Maybach 4"
+                }
+            ],
+            "sections": [
+                {
+                    "heading": "1. Հիմնադրություն և առաջին քայլերը",
+                    "content": "Maybach հիմնադրվել է 1909 թվականին Վիլհելմ Մայբախի կողմից՝ որպես բացառիկ գերմանական ավտոմոբիլային ընկերություն, որը սկսեց արտադրել շքեղ ավտոմոբիլներ և շարժիչներ։ Մայբախը հայտնի է դառնում իր տեխնիկական խառնուրդներով՝ բարձր կատարողականությամբ և նորարարական լուծումներով, որոնք այդ ժամանակի շուկայի առաջատարներից էին։ Վիլհելմ Մայբախը, որը նախապես աշխատել էր Daimler-Benz-ի հետ, սկզբում մշակել էր բացառիկ շարժիչներ, որոնք նախատեսված էին նաև ավիացիայի համար։ Այնուհետև, նրա ընկերությունը դարձրեց իր ուշադրությունը ավտոմոբիլների արտադրությանը՝ պատրաստելով շքեղ և ուժեղ մեքենաներ, որոնք հատկանշվում էին որակով և տեխնոլոգիական առաջընթացով։ Շարժիչների և ավտոմոբիլների արտադրության մեջ Maybach-ը դարձավ գերմանական շուկայի նշանավոր ներկայացուցիչ՝ մտնելով առաջին տեղերը ավտոմոբիլային տեխնոլոգիաների աշխարհում։ Այսօր Maybach-ի անունը հանդիսանում է բարձրակարգ ավտոմոբիլների խորհրդանիշ, որոնք ունեն բացառիկ շարժիչներ և դիզայն։"
+                },
+                {
+                    "heading": "2. Պատերազմից հետո և Maybach-ի վերածնունդը",
+                    "content": "Երկրորդ համաշխարհային պատերազմից հետո, երբ Maybach-ը ստիպված էր դադարեցնել արտադրությունը, այն նորից սկսեց զարգանալ 1950-ական թվականներին։ Պատերազմից հետո ընկերությունը հայտնվել էր դժվարին իրավիճակում՝ ֆինանսական դժվարություններով ու նյութերի պակասով։ Սակայն արդեն 1960-ական թվականներին այն ձեռք բերեց նոր ոգևորություն, երբ Mercedes-Benz-ը ձեռք բերեց ընկերությունը և ինտեգրեց այն իր մեջ՝ ստեղծելով Mercedes-Maybach բրենդը։ Այդ ժամանակից սկսած, Maybach-ը դառնում է մոդելների բարձրակարգ շուկայի մասը, որտեղ շքեղությունը և նորարարական տեխնոլոգիաները միավորվում են՝ ապահովելով բացառիկ ապրանքներ։ 1997 թվականին Mercedes-Benz-ը վերաբացել է Maybach բրենդը՝ կոտրելով նոր շուկաներ՝ նպատակ ունենալով պատրաստել գերշքեղ ավտոմոբիլներ, որոնք համարվում էին ամենաբարձր որակի։ Մայբախը թողարկեց իր առաջին նոր մոդելները՝ Maybach 57 և Maybach 62, որոնք ցույց տվեցին ընկերության վերածնունդը։ Այդ մոդելները նշում էին մի նոր դարաշրջան ավտոմոբիլային շքեղության ոլորտում՝ դառնալով յուրահատուկ ու բարձրակարգ բրենդի խորհրդանիշ։"
+                },
+                {
+                    "heading": "3. Ներկայիս զարգացումներն ու նորարարությունները",
+                    "content": [
+                        "2002 թվականին, երբ Mercedes-Benz-ը լիովին վերագործարկեց Maybach-ը, ընկերությունը սկսեց արտադրել նորագույն մոդելներ՝ ինչպիսիք էին Maybach 57 և Maybach 62։ Այդ մոդելները ներկայացնում էին շքեղ ավտոմոբիլներ, որոնք առանձնանում էին իրարից տարբեր տեխնոլոգիաներով՝ հզոր շարժիչներ, նորարարական տեխնոլոգիաներ, բարձրակարգ նյութեր։ Այս ավտոմոբիլները դարձան գլոբալ շուկայում շքեղության ու բարձրակարգության խորհրդանիշները։ Ի վերջո, Mercedes-Maybach շարունակում է բիզնեսը՝ ստեղծելով ավելի նոր մոդելներ՝ Maybach S-Class, Maybach GLS, որը համակցում են նորարարական տեխնոլոգիաները՝ ավտոմատ վարում, անվտանգություն, սառեցման համակարգեր, աուդիո տեխնոլոգիա։ Այս ավտոմոբիլները մշակվում են անհավատալի հարմարավետությամբ՝ ապահովելով ամենաբարձր մակարդակի շքեղություն և անվտանգություն։",
+                        "Նորագույն տեխնոլոգիաներն ու դիզայնները դարձնում են Maybach-ը ավտոմոբիլային արդյունաբերության առաջատարներից մեկը։ Այնուհետև, 2020 թվականին ընկերությունը ներկայացրեց նոր կոմբինացված մոդելներ՝ մատչելի շքեղ ավտոմոբիլներ՝ առաջարկելով նաև ավելի բարձրարժեք տարբերակներ, որոնք համատեղում են կատարյալ արագություն, նորարարական տեխնոլոգիաներ և աննախադեպ հարմարավետություն։"
+                    ]
+                }
+            ]
+        }
+    ],
+    "About_Videos": [
+        {
+            "videoList": [
+                {
+                    "src": "/images/video-3.mp4",
+                    "title": "Maybach Video 1"
+                },
+                {
+                    "src": "/images/video-5.mp4",
+                    "title": "Maybach Video 2"
+                }
+            ]
+        }
+    ],
+    "About_diagrams": [
+        {
+            "lang": "en",
+            "charts": [
+                {
+                    "title": "Top 5 Most Comfortable Cars",
+                    "data": [
+                        [
+                            "Country",
+                            "Production (Mhl)"
+                        ],
+                        [
+                            "Maybach",
+                            57.8
+                        ],
+                        [
+                            "Rolls Royce",
+                            50
+                        ],
+                        [
+                            "Maserati",
+                            28.6
+                        ],
+                        [
+                            "Bentley",
+                            39.7
+                        ],
+                        [
+                            "Aston Martin",
+                            27.5
+                        ]
+                    ]
+                },
+                {
+                    "title": "Top 5 Best Luxury Class Cars",
+                    "data": [
+                        [
+                            "Country",
+                            "Production (Mhl)"
+                        ],
+                        [
+                            "Maybach",
+                            57.8
+                        ],
+                        [
+                            "Rolls Royce",
+                            50
+                        ],
+                        [
+                            "Maserati",
+                            28.6
+                        ],
+                        [
+                            "Bentley",
+                            39.7
+                        ],
+                        [
+                            "Aston Martin",
+                            27.5
+                        ]
+                    ]
+                },
+                {
+                    "title": "Top 5 Best Representative Cars",
+                    "data": [
+                        [
+                            "Country",
+                            "Production (Mhl)"
+                        ],
+                        [
+                            "Maybach",
+                            57.8
+                        ],
+                        [
+                            "Rolls Royce",
+                            50
+                        ],
+                        [
+                            "Maserati",
+                            28.6
+                        ],
+                        [
+                            "Bentley",
+                            39.7
+                        ],
+                        [
+                            "Aston Martin",
+                            27.5
+                        ]
+                    ]
+                }
+            ],
+            "button": {
+                "text": "For Information",
+                "to": "/content"
+            }
+        },
+        {
+            "lang": "ru",
+            "charts": [
+                {
+                    "title": "Топ-5 самых комфортных автомобилей",
+                    "data": [
+                        [
+                            "Country",
+                            "Production (Mhl)"
+                        ],
+                        [
+                            "Майбах",
+                            57.8
+                        ],
+                        [
+                            "Роллс-Ройс",
+                            50
+                        ],
+                        [
+                            "Мазерати",
+                            28.6
+                        ],
+                        [
+                            "Бентли",
+                            39.7
+                        ],
+                        [
+                            "Астон Мартин",
+                            27.5
+                        ]
+                    ]
+                },
+                {
+                    "title": "Топ-5 лучших автомобилей класса люкс",
+                    "data": [
+                        [
+                            "Country",
+                            "Production (Mhl)"
+                        ],
+                        [
+                            "Майбах",
+                            57.8
+                        ],
+                        [
+                            "Роллс-Ройс",
+                            50
+                        ],
+                        [
+                            "Мазерати",
+                            28.6
+                        ],
+                        [
+                            "Бентли",
+                            39.7
+                        ],
+                        [
+                            "Астон Мартин",
+                            27.5
+                        ]
+                    ]
+                },
+                {
+                    "title": "Топ-5 лучших представительских автомобилей",
+                    "data": [
+                        [
+                            "Country",
+                            "Production (Mhl)"
+                        ],
+                        [
+                            "Майбах",
+                            57.8
+                        ],
+                        [
+                            "Роллс-Ройс",
+                            50
+                        ],
+                        [
+                            "Мазерати",
+                            28.6
+                        ],
+                        [
+                            "Бентли",
+                            39.7
+                        ],
+                        [
+                            "Астон Мартин",
+                            27.5
+                        ]
+                    ]
+                }
+            ],
+            "button": {
+                "text": "Для информации",
+                "to": "/content"
+            }
+        },
+        {
+            "lang": "am",
+            "charts": [
+                {
+                    "title": "Թոփ 5 լավագույն հարմարավետությամբ մեքենաները",
+                    "data": [
+                        [
+                            "Country",
+                            "Production (Mhl)"
+                        ],
+                        [
+                            "Մայբախ",
+                            57.8
+                        ],
+                        [
+                            "Ռոլս-Ռոյս",
+                            50
+                        ],
+                        [
+                            "Մազերատի",
+                            28.6
+                        ],
+                        [
+                            "Բենտլի",
+                            39.7
+                        ],
+                        [
+                            "Ասթոն Մարտին",
+                            27.5
+                        ]
+                    ]
+                },
+                {
+                    "title": "Թոփ 5 լավագույն լյուքս դասի մեքենաները",
+                    "data": [
+                        [
+                            "Country",
+                            "Production (Mhl)"
+                        ],
+                        [
+                            "Մայբախ",
+                            57.8
+                        ],
+                        [
+                            "Ռոլս-Ռոյս",
+                            50
+                        ],
+                        [
+                            "Մազերատի",
+                            28.6
+                        ],
+                        [
+                            "Բենտլի",
+                            39.7
+                        ],
+                        [
+                            "Ասթոն Մարտին",
+                            27.5
+                        ]
+                    ]
+                },
+                {
+                    "title": "Թոփ 5 լավագույն ներկայացուցչական մեքենաները",
+                    "data": [
+                        [
+                            "Country",
+                            "Production (Mhl)"
+                        ],
+                        [
+                            "Մայբախ",
+                            57.8
+                        ],
+                        [
+                            "Ռոլս-Ռոյս",
+                            50
+                        ],
+                        [
+                            "Մազերատի",
+                            28.6
+                        ],
+                        [
+                            "Բենտլի",
+                            39.7
+                        ],
+                        [
+                            "Ասթոն Մարտին",
+                            27.5
+                        ]
+                    ]
+                }
+            ],
+            "button": {
+                "text": "Ինֆորմացիայի համար",
+                "to": "/content"
+            }
+        }
+    ],
+    "Contact_us": [
+        {
+            "lang": "en",
+            "contactInfo": {
+                "phoneLabel": "Phone Number: +49 711 17 0",
+                "email": {
+                    "label": "Email:",
+                    "url": "https://info@maybach.com/",
+                    "text": "info@maybach.com"
+                },
+                "address": "Address: Maybachstraße 1, 70771 Leinfelden-Echterdingen, Germany",
+                "socialLinks": [
+                    {
+                        "url": "https://www.instagram.com/mercedesmaybach/",
+                        "imageSrc": "/images/instagram.png",
+                        "alt": "Instagram"
+                    },
+                    {
+                        "url": "https://x.com/MercedesBenz",
+                        "imageSrc": "/images/twitter.png",
+                        "alt": "Twitter"
+                    },
+                    {
+                        "url": "https://www.facebook.com/officialmercedesmaybach/",
+                        "imageSrc": "/images/meta.png",
+                        "alt": "Facebook"
+                    }
+                ]
+            },
+            "map": {
+                "iframeSrc": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2622.3195276312865!2d9.186591815674214!3d48.69400771926866!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4799dc38aee8b6b%3A0x4b3f1b4a5192b197!2sMaybachstra%C3%9Fe%201%2C%2070771%20Leinfelden-Echterdingen%2C%20Germany!5e0!3m2!1sen!2s!4v1614029359594!5m2!1sen!2s"
+            },
+            "button": {
+                "to": "/",
+                "text": "Home"
+            }
+        },
+        {
+            "lang": "ru",
+            "contactInfo": {
+                "phoneLabel": "Номер телефона: +49 711 17 0",
+                "email": {
+                    "label": "Эл. почта:",
+                    "url": "https://info@maybach.com/",
+                    "text": "info@maybach.com"
+                },
+                "address": "Адрес: Maybachstraße 1, 70771 Лайнфельден-Эхтердинген, Германия",
+                "socialLinks": [
+                    {
+                        "url": "https://www.instagram.com/mercedesmaybach/",
+                        "imageSrc": "/images/instagram.png",
+                        "alt": "Инстаграм"
+                    },
+                    {
+                        "url": "https://x.com/MercedesBenz",
+                        "imageSrc": "/images/twitter.png",
+                        "alt": "Твиттер"
+                    },
+                    {
+                        "url": "https://www.facebook.com/officialmercedesmaybach/",
+                        "imageSrc": "/images/meta.png",
+                        "alt": "Фейсбук"
+                    }
+                ]
+            },
+            "map": {
+                "iframeSrc": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2622.3195276312865!2d9.186591815674214!3d48.69400771926866!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4799dc38aee8b6b%3A0x4b3f1b4a5192b197!2sMaybachstra%C3%9Fe%201%2C%2070771%20Leinfelden-Echterdingen%2C%20Germany!5e0!3m2!1sen!2s!4v1614029359594!5m2!1sen!2s"
+            },
+            "button": {
+                "to": "/",
+                "text": "Главная"
+            }
+        },
+        {
+            "lang": "am",
+            "contactInfo": {
+                "phoneLabel": "Հեռախոսահամար: +49 711 17 0",
+                "email": {
+                    "label": "Էլ․ հասցե:",
+                    "url": "https://info@maybach.com/",
+                    "text": "info@maybach.com"
+                },
+                "address": "Հասցե: Maybachstraße 1, 70771 Leinfelden-Echterdingen, Գերմանիա",
+                "socialLinks": [
+                    {
+                        "url": "https://www.instagram.com/mercedesmaybach/",
+                        "imageSrc": "/images/instagram.png",
+                        "alt": "Instagram"
+                    },
+                    {
+                        "url": "https://x.com/MercedesBenz",
+                        "imageSrc": "/images/twitter.png",
+                        "alt": "Twitter"
+                    },
+                    {
+                        "url": "https://www.facebook.com/officialmercedesmaybach/",
+                        "imageSrc": "/images/meta.png",
+                        "alt": "Facebook"
+                    }
+                ]
+            },
+            "map": {
+                "iframeSrc": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2622.3195276312865!2d9.186591815674214!3d48.69400771926866!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4799dc38aee8b6b%3A0x4b3f1b4a5192b197!2sMaybachstra%C3%9Fe%201%2C%2070771%20Leinfelden-Echterdingen%2C%20Germany!5e0!3m2!1sen!2s!4v1614029359594!5m2!1sen!2s"
+            },
+            "button": {
+                "to": "/",
+                "text": "Գլխավոր"
+            }
+        }
+    ],
+    "Footer": [
+        {
+            "lang": "en",
+            "contacts": [
+                {
+                    "type": "phone",
+                    "label": "Phone",
+                    "value": "+374-77-22-16-40",
+                    "href": "tel:+374-77-22-16-40"
+                },
+                {
+                    "type": "email",
+                    "label": "Email",
+                    "value": "vacheweb2004@gmail.com",
+                    "href": "mailto:vacheweb2004@gmail.com"
+                }
+            ],
+            "socialIcons": [
+                {
+                    "platform": "GitLab",
+                    "href": "https://gitlab.com/VachaganProgram",
+                    "iconClass": "fa-brands fa-gitlab"
+                },
+                {
+                    "platform": "Instagram",
+                    "href": "https://www.instagram.com/vach_web_developer/",
+                    "iconClass": "fa-brands fa-instagram"
+                },
+                {
+                    "platform": "Facebook",
+                    "href": "https://www.facebook.com/profile.php?id=61572173837827",
+                    "iconClass": "fa-brands fa-facebook"
+                }
+            ],
+            "links": [
+                {
+                    "platform": "GitHub",
+                    "href": "https://github.com/VachaganProgram"
+                },
+                {
+                    "platform": "CodePen",
+                    "href": "https://codepen.io/VachaganProgram"
+                }
+            ],
+            "author": {
+                "text": "Created by Vachagan Sargsyan in 2025",
+                "link": {
+                    "name": "Vachagan Sargsyan",
+                    "href": "https://github.com/VachaganProgram"
+                }
+            }
+        },
+        {
+            "lang": "ru",
+            "contacts": [
+                {
+                    "type": "phone",
+                    "label": "Телефон",
+                    "value": "+374-77-22-16-40",
+                    "href": "tel:+374-77-22-16-40"
+                },
+                {
+                    "type": "email",
+                    "label": "Электронная почта",
+                    "value": "vacheweb2004@gmail.com",
+                    "href": "mailto:vacheweb2004@gmail.com"
+                }
+            ],
+            "socialIcons": [
+                {
+                    "platform": "GitLab",
+                    "href": "https://gitlab.com/VachaganProgram",
+                    "iconClass": "fa-brands fa-gitlab"
+                },
+                {
+                    "platform": "Instagram",
+                    "href": "https://www.instagram.com/vach_web_developer/",
+                    "iconClass": "fa-brands fa-instagram"
+                },
+                {
+                    "platform": "Facebook",
+                    "href": "https://www.facebook.com/profile.php?id=61572173837827",
+                    "iconClass": "fa-brands fa-facebook"
+                }
+            ],
+            "links": [
+                {
+                    "platform": "GitHub",
+                    "href": "https://github.com/VachaganProgram"
+                },
+                {
+                    "platform": "CodePen",
+                    "href": "https://codepen.io/VachaganProgram"
+                }
+            ],
+            "author": {
+                "text": "Создано Вачаган Саргсян-ом в 2025 году",
+                "link": {
+                    "name": "Вачаган Саргсян",
+                    "href": "https://github.com/VachaganProgram"
+                }
+            }
+        },
+        {
+            "lang": "am",
+            "contacts": [
+                {
+                    "type": "phone",
+                    "label": "Հեռախոսահամար",
+                    "value": "+374-77-22-16-40",
+                    "href": "tel:+374-77-22-16-40"
+                },
+                {
+                    "type": "email",
+                    "label": "Էլ․հասցե",
+                    "value": "vacheweb2004@gmail.com",
+                    "href": "mailto:vacheweb2004@gmail.com"
+                }
+            ],
+            "socialIcons": [
+                {
+                    "platform": "GitLab",
+                    "href": "https://gitlab.com/VachaganProgram",
+                    "iconClass": "fa-brands fa-gitlab"
+                },
+                {
+                    "platform": "Instagram",
+                    "href": "https://www.instagram.com/vach_web_developer/",
+                    "iconClass": "fa-brands fa-instagram"
+                },
+                {
+                    "platform": "Facebook",
+                    "href": "https://www.facebook.com/profile.php?id=61572173837827",
+                    "iconClass": "fa-brands fa-facebook"
+                }
+            ],
+            "links": [
+                {
+                    "platform": "GitHub",
+                    "href": "https://github.com/VachaganProgram"
+                },
+                {
+                    "platform": "CodePen",
+                    "href": "https://codepen.io/VachaganProgram"
+                }
+            ],
+            "author": {
+                "text": "Ստեղծվել է Վաչագան Սարգսյան-ի կողմից 2025 թվականին",
+                "link": {
+                    "name": "Վաչագան Սարգսյան",
+                    "href": "https://github.com/VachaganProgram"
+                }
+            }
+        }
+    ],
+"NotFound": [
+  {
+    "image": {
+      "src": "/images/NotFound.jpg",
+      "alt": "NotFoundimg"
+    }
+  }
+]
+
+}

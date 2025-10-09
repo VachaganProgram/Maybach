@@ -1,0 +1,73 @@
+.title h1 {
+    padding-top: 80px;
+    font-size: 40px;
+    font-family: "Arial";
+    font-weight: bolder;
+    margin-bottom: 10px;
+    color: #b5a642;
+    text-align: center;
+  }
+  .Descr h2 {
+    font-size: 30px;
+    font-family: "Arial";
+    font-weight: bolder;
+    color: #e8c547;
+    text-align: center;
+  }
+  .Descr p {
+    text-indent: 30px;
+    display: flex;
+    flex-direction: column;
+    font-size: 20px;
+    margin: 30px 0;
+    color: slategrey;
+    text-align: justify;
+  }
+  .Images {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+  .Images img {
+    width: 24%;
+    height: auto;
+  }
+  
+  .Images img {
+    flex: 300px;
+    height: auto;
+    border-radius: 10px;
+  }
+  @media (max-width:1024px) {
+    .Images{
+        flex-wrap: wrap;
+      }
+      .Images img{
+        width: 300px;
+      }
+      .title h1{
+        font-size: 30px;
+      }
+  }
+  @media (max-width: 768px) {
+    .Images {
+      flex-wrap: wrap;
+      flex-direction: column;
+      align-items: center;
+  }
+    .Images img{
+      width: 90%;
+  }
+}
+@media (max-width: 420px) {
+    .Gallery {
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+    .description h2{
+      font-size: 25px;
+    }
+  }
